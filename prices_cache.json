@@ -25,7 +25,7 @@
       "since": null
     },
     "petrol_lu": {
-      "fails": 300,
+      "fails": 301,
       "last_error": "Site injoignable : 500 Server Error: Internal Server Error for url: https://www.petrol.lu/prix-officiels/",
       "since": "2026-12-02T19:10:14+01:00"
     },
@@ -38,11 +38,11 @@
   "incidents": {
     "source:petrol_lu": {
       "body": "Source : petrol.lu (mazout Luxembourg)\nAdresse : https://www.petrol.lu/prix-officiels/\nPremier échec : 02/12/2026 à 19:10\nÉchecs consécutifs : 12\nDernière erreur : Site injoignable : 500 Server Error: Internal Server Error for url: https://www.petrol.lu/prix-officiels/\n\nTant que ce problème dure, les prix de cette source ne sont plus mis à jour. Les autres sources continuent de fonctionner normalement.",
-      "last_sent": "2026-12-02T20:05:18+01:00",
+      "last_sent": "2026-12-03T20:10:16+01:00",
       "mail_sent": true,
       "ntfy_sent": true,
       "opened": "2026-12-02T20:05:18+01:00",
-      "reminder": false,
+      "reminder": true,
       "title": "petrol.lu (mazout Luxembourg) en échec depuis 55 min"
     }
   },
