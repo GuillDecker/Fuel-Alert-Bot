@@ -25,7 +25,7 @@
       "since": null
     },
     "petrol_lu": {
-      "fails": 167,
+      "fails": 168,
       "last_error": "Site injoignable : 500 Server Error: Internal Server Error for url: https://www.petrol.lu/prix-officiels/",
       "since": "2026-12-02T19:10:14+01:00"
     },
@@ -49,50 +49,50 @@
   "prices": {
     "be": {
       "diesel": {
-        "date": "2026-12-03",
-        "value": "2.2010"
+        "date": "2026-12-04",
+        "value": "2.2230"
       },
       "mazout": {
-        "date": "2026-12-03",
-        "value": "1.3064"
+        "date": "2026-12-04",
+        "value": "1.3016"
       },
       "sp95": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "value": "1.7820"
       },
       "sp98": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "value": "1.8740"
       }
     },
     "fr": {
       "diesel": {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "value": "1.999"
       },
       "diesel_a": {
-        "date": "2026-12-02",
-        "value": "2.189"
+        "date": "2026-12-03",
+        "value": "2.1815"
       },
       "mazout": {
-        "date": "2026-11-23",
-        "value": "1.62356"
+        "date": "2026-11-30",
+        "value": "1.56216"
       },
       "sp95": {
-        "date": "2026-12-02",
-        "value": "1.889"
+        "date": "2026-12-03",
+        "value": "1.888"
       },
       "sp95_a": {
-        "date": "2026-12-02",
-        "value": "2.024"
+        "date": "2026-12-03",
+        "value": "2.023"
       },
       "sp98": {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "value": "1.99"
       },
       "sp98_a": {
-        "date": "2026-12-02",
-        "value": "2.134"
+        "date": "2026-12-03",
+        "value": "2.129"
       }
     },
     "lu": {
