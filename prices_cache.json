@@ -5,8 +5,8 @@
   },
   "health": {
     "carbu_lu": {
-      "fails": 1,
-      "last_error": "Site injoignable : HTTPSConnectionPool(host='carbu.com', port=443): Max retries exceeded with url: /luxembourg/index.php/prixmaximum (Caused by ConnectTimeoutError(<HTTPSConnection(host='carbu.com', port=443) at 0x78fe95b3f170>, 'Connection to carbu.com timed out. (connect timeout=10)'))",
+      "fails": 2,
+      "last_error": "Site injoignable : HTTPSConnectionPool(host='carbu.com', port=443): Read timed out. (read timeout=10)",
       "since": "2026-12-04T10:25:16+01:00"
     },
     "fr_fioul": {
@@ -25,7 +25,7 @@
       "since": null
     },
     "petrol_lu": {
-      "fails": 472,
+      "fails": 473,
       "last_error": "Site injoignable : 500 Server Error: Internal Server Error for url: https://www.petrol.lu/prix-officiels/",
       "since": "2026-12-02T19:10:14+01:00"
     },
