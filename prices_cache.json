@@ -5,9 +5,9 @@
   },
   "health": {
     "carbu_lu": {
-      "fails": 1,
-      "last_error": "Tableau des prix maximum introuvable ou incomplet sur carbu.com",
-      "since": "2026-12-07T09:35:14+01:00"
+      "fails": 0,
+      "last_error": null,
+      "since": null
     },
     "fr_fioul": {
       "fails": 0,
@@ -25,7 +25,7 @@
       "since": null
     },
     "petrol_lu": {
-      "fails": 1326,
+      "fails": 1327,
       "last_error": "Site injoignable : 500 Server Error: Internal Server Error for url: https://www.petrol.lu/prix-officiels/",
       "since": "2026-12-02T19:10:14+01:00"
     },
