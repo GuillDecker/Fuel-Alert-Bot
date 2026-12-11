@@ -5,8 +5,8 @@
   },
   "health": {
     "carbu_lu": {
-      "fails": 1,
-      "last_error": "Site injoignable : HTTPSConnectionPool(host='carbu.com', port=443): Max retries exceeded with url: /luxembourg/index.php/prixmaximum (Caused by ConnectTimeoutError(<HTTPSConnection(host='carbu.com', port=443) at 0x737a0aa6c860>, 'Connection to carbu.com timed out. (connect timeout=10)'))",
+      "fails": 2,
+      "last_error": "Site injoignable : HTTPSConnectionPool(host='carbu.com', port=443): Read timed out. (read timeout=10)",
       "since": "2026-12-11T15:05:15+01:00"
     },
     "fr_fioul": {
