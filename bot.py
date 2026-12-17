@@ -71,9 +71,12 @@ FUEL_LABELS = {"diesel": "Diesel", "sp95": "SP95", "sp98": "SP98", "mazout": "Ma
                "diesel_a": "Diesel autoroute", "sp95_a": "SP95 autoroute", "sp98_a": "SP98 autoroute"}
 
 SOURCES = {
+    # Correctif temporaire du 17/12/2026 : carbu.com bloque désormais les machines de GitHub.
+    # Les carburants du Luxembourg sont lus sur la page officielle du ministère de l'Économie.
+    # (Le nom interne « carbu_lu » est gardé exprès : le cache et les alertes restent cohérents.)
     "carbu_lu": {
-        "label": "carbu.com (Luxembourg)",
-        "url": "https://carbu.com/luxembourg/index.php/prixmaximum",
+        "label": "guichet.public.lu (Luxembourg, ministère)",
+        "url": "https://guichet.public.lu/fr/citoyens/outils/prix-prod-petrol.html",
         "country": "lu",
     },
     "petrol_lu": {
@@ -252,6 +255,49 @@ def parse_carbu_lu(html):
     raise SourceError("Tableau des prix maximum introuvable ou incomplet sur carbu.com")
 
 
+MOIS_FR = {"janvier": 1, "février": 2, "fevrier": 2, "mars": 3, "avril": 4, "mai": 5, "juin": 6,
+           "juillet": 7, "août": 8, "aout": 8, "septembre": 9, "octobre": 10, "novembre": 11,
+           "décembre": 12, "decembre": 12}
+GUICHET_ROWS = {"sp95": "essence 95", "sp98": "essence 98", "diesel": "gasoil diesel"}
+
+
+def parse_guichet_lu(html):
+    """Page officielle du ministère : « Prix applicables à partir du 17 décembre 2026 », puis un
+    tableau dont on lit la colonne « Avec TVA » des lignes Essence 95, Essence 98 et Gasoil diesel."""
+    soup = BeautifulSoup(html, "html.parser")
+    text = " ".join(soup.get_text(" ").split())
+    d = None
+    m = re.search(r"applicables?\s+à\s+partir\s+du\s+(\d{1,2})(?:er)?\s+([a-zéèêûôà]+)\s+(\d{4})", text, re.I)
+    if m and m.group(2).lower() in MOIS_FR:
+        try:
+            d = date(int(m.group(3)), MOIS_FR[m.group(2).lower()], int(m.group(1)))
+        except ValueError:
+            d = None
+
+    prices = {}
+    for table in soup.find_all("table"):
+        col = None
+        for row in own_rows(table):
+            cells = row.find_all(["th", "td"])
+            texts = [cell_text(c).lower() for c in cells]
+            if col is None:
+                if any("avec tva" in t for t in texts):
+                    col = next(i for i, t in enumerate(texts) if "avec tva" in t)
+                continue
+            if len(cells) <= col or not texts:
+                continue
+            for fuel, start_label in GUICHET_ROWS.items():
+                if fuel not in prices and texts[0].startswith(start_label):
+                    price = parse_price(cell_text(cells[col]))
+                    if price is not None:
+                        prices[fuel] = check_range("carbu_lu", fuel, price)
+
+    missing = [FUEL_LABELS[f] for f in GUICHET_ROWS if f not in prices]
+    if missing:
+        raise SourceError(f"Prix introuvables sur guichet.public.lu : {', '.join(missing)}")
+    return prices, {f: d for f in prices}
+
+
 def parse_petrol_lu(html):
     """Tableau « Prix maxima » : on lit la ligne TVAC la plus récente,
     colonne « Gasoil chauff. BTS » repérée par son en-tête."""
@@ -420,7 +466,7 @@ def parse_fr_fioul(raw):
     raise SourceError("Ligne « France » introuvable dans le Bulletin pétrolier")
 
 
-PARSERS = {"carbu_lu": parse_carbu_lu, "petrol_lu": parse_petrol_lu, "spf_be": parse_spf_be,
+PARSERS = {"carbu_lu": parse_guichet_lu, "petrol_lu": parse_petrol_lu, "spf_be": parse_spf_be,
            "fr_stations": parse_fr_stations, "fr_fioul": parse_fr_fioul}
 
 
