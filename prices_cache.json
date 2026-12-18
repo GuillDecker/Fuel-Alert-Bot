@@ -38,61 +38,61 @@
   "incidents": {
     "date:fr_fioul": {
       "body": "Les prix de Bulletin pétrolier UE (mazout France) sont lus correctement, mais pas leur date de validité (Mazout). La notification affichera « ? » à la place de la date.\nAdresse : https://energy.ec.europa.eu/document/download/264c2d0f-f161-4ea3-a777-78faae59bea0_en?filename=Weekly%20Oil%20Bulletin%20Weekly%20prices%20with%20Taxes%20-%202024-02-19.xlsx",
-      "last_sent": "2026-12-17T09:05:17+01:00",
+      "last_sent": "2026-12-18T09:05:19+01:00",
       "mail_sent": true,
       "ntfy_sent": true,
       "opened": "2026-12-17T09:05:17+01:00",
-      "reminder": false,
+      "reminder": true,
       "title": "Date de validité illisible sur Bulletin pétrolier UE (mazout France)"
     }
   },
   "prices": {
     "be": {
       "diesel": {
-        "date": "2026-12-18",
-        "value": "2.0660"
+        "date": "2026-12-19",
+        "value": "2.1100"
       },
       "mazout": {
-        "date": "2026-12-18",
-        "value": "1.1579"
+        "date": "2026-12-19",
+        "value": "1.1964"
       },
       "sp95": {
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "value": "1.7700"
       },
       "sp98": {
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "value": "1.8440"
       }
     },
     "fr": {
       "diesel": {
-        "date": "2026-12-17",
-        "value": "1.904"
+        "date": "2026-12-18",
+        "value": "1.899"
       },
       "diesel_a": {
-        "date": "2026-12-17",
-        "value": "2.117"
+        "date": "2026-12-18",
+        "value": "2.139"
       },
       "mazout": {
         "date": null,
         "value": "1.47144"
       },
       "sp95": {
-        "date": "2026-12-17",
-        "value": "1.869"
+        "date": "2026-12-18",
+        "value": "1.863"
       },
       "sp95_a": {
-        "date": "2026-12-17",
-        "value": "2.006"
+        "date": "2026-12-18",
+        "value": "2.009"
       },
       "sp98": {
-        "date": "2026-12-17",
-        "value": "1.978"
+        "date": "2026-12-18",
+        "value": "1.972"
       },
       "sp98_a": {
-        "date": "2026-12-17",
-        "value": "2.112"
+        "date": "2026-12-18",
+        "value": "2.121"
       }
     },
     "lu": {
