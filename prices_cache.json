@@ -5,9 +5,9 @@
   },
   "health": {
     "carbu_lu": {
-      "fails": 1,
-      "last_error": "Site injoignable : HTTPSConnectionPool(host='guichet.public.lu', port=443): Max retries exceeded with url: /fr/citoyens/outils/prix-prod-petrol.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='guichet.public.lu', port=443) at 0x7f3342c82a80>, 'Connection to guichet.public.lu timed out. (connect timeout=10)'))",
-      "since": "2026-12-20T21:10:19+01:00"
+      "fails": 0,
+      "last_error": null,
+      "since": null
     },
     "fr_fioul": {
       "fails": 0,
