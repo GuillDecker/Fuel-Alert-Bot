@@ -36,6 +36,15 @@
     }
   },
   "incidents": {
+    "date:carbu_lu": {
+      "body": "Les prix de guichet.public.lu (Luxembourg, ministère) sont lus correctement, mais pas leur date de validité (SP95, SP98, Diesel). La notification affichera « ? » à la place de la date.\nAdresse : https://guichet.public.lu/fr/citoyens/outils/prix-prod-petrol.html",
+      "last_sent": "2027-01-01T00:00:13+01:00",
+      "mail_sent": true,
+      "ntfy_sent": true,
+      "opened": "2027-01-01T00:00:13+01:00",
+      "reminder": false,
+      "title": "Date de validité illisible sur guichet.public.lu (Luxembourg, ministère)"
+    },
     "date:fr_fioul": {
       "body": "Les prix de Bulletin pétrolier UE (mazout France) sont lus correctement, mais pas leur date de validité (Mazout). La notification affichera « ? » à la place de la date.\nAdresse : https://energy.ec.europa.eu/document/download/264c2d0f-f161-4ea3-a777-78faae59bea0_en?filename=Weekly%20Oil%20Bulletin%20Weekly%20prices%20with%20Taxes%20-%202024-02-19.xlsx",
       "last_sent": "2026-12-31T09:45:17+01:00",
@@ -67,50 +76,50 @@
     },
     "fr": {
       "diesel": {
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "value": "1.899"
       },
       "diesel_a": {
-        "date": "2026-12-31",
-        "value": "2.0845"
+        "date": "2027-01-01",
+        "value": "2.071"
       },
       "mazout": {
         "date": null,
         "value": "1.46124"
       },
       "sp95": {
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "value": "1.885"
       },
       "sp95_a": {
-        "date": "2026-12-31",
-        "value": "1.999"
+        "date": "2027-01-01",
+        "value": "1.995"
       },
       "sp98": {
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "value": "1.988"
       },
       "sp98_a": {
-        "date": "2026-12-31",
-        "value": "2.102"
+        "date": "2027-01-01",
+        "value": "2.099"
       }
     },
     "lu": {
       "diesel": {
-        "date": "2026-12-31",
-        "value": "1.682"
+        "date": null,
+        "value": "1.671"
       },
       "mazout": {
         "date": "2026-12-31",
         "value": "1.177"
       },
       "sp95": {
-        "date": "2026-12-31",
-        "value": "1.583"
+        "date": null,
+        "value": "1.597"
       },
       "sp98": {
-        "date": "2026-12-31",
-        "value": "1.702"
+        "date": null,
+        "value": "1.718"
       }
     }
   },
