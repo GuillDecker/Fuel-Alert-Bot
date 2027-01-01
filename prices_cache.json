@@ -38,11 +38,11 @@
   "incidents": {
     "date:carbu_lu": {
       "body": "Les prix de guichet.public.lu (Luxembourg, ministère) sont lus correctement, mais pas leur date de validité (SP95, SP98, Diesel). La notification affichera « ? » à la place de la date.\nAdresse : https://guichet.public.lu/fr/citoyens/outils/prix-prod-petrol.html",
-      "last_sent": "2027-01-01T00:00:13+01:00",
+      "last_sent": "2027-01-02T00:05:12+01:00",
       "mail_sent": true,
       "ntfy_sent": true,
       "opened": "2027-01-01T00:00:13+01:00",
-      "reminder": false,
+      "reminder": true,
       "title": "Date de validité illisible sur guichet.public.lu (Luxembourg, ministère)"
     },
     "date:fr_fioul": {
